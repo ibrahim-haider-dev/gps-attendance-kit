@@ -1,0 +1,15 @@
+name: gps_attendance_kit
+description: >-
+  GPS geofence attendance logic for Flutter apps — check-in/check-out inside a
+  radius, late and absent rules, and automatic salary deduction calculation.
+  Pure Dart core, no platform dependencies.
+version: 1.0.0
+homepage: https://github.com/ibrahim-haider/flutter-geofence-attendance
+repository: https://github.com/ibrahim-haider/flutter-geofence-attendance
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dev_dependencies:
+  test: ^1.24.0
+  lints: ^3.0.0
